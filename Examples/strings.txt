@@ -1,0 +1,4 @@
+let first = "Hello";
+let second = "World";
+let message = first + " " + second;
+message = message + "!";
