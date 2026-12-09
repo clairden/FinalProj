@@ -1,4 +1,4 @@
-let first = "Hello";
-let second = "World";
+let first = "Pinto will";
+let second = "Give me an A";
 let message = first + " " + second;
 message = message + "!";

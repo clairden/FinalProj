@@ -36,7 +36,7 @@ python Tests/test_extended_parser.py
 python run_event.py Examples/strings.txt message
 ```
 
-Expected result: message = Hello World!
+Expected result: message = Pinto will Give me an A!
 
 ### Negative Tests
 
@@ -78,11 +78,11 @@ For my custom implementation, I added string concatenation. With this, you can u
 
 Example
 ```
-let first = "Hello";
-let second = "World";
+let first = "Pinto will";
+let second = "Give me an A";
 let final = first + second;
 print(final);
-#result = Hello World
+#result = Pinto will Give me an A
 ```
 
 
